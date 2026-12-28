@@ -28,6 +28,17 @@ The project consists of five educational study guides covering theoretical conce
 ## 3. Project Development
 
 The educational project was organized into five study guides.
+### Study guides and references
+
+The study guides and references are available in Brazilian Portuguese:
+
+- [Part 1 — Fundamentals](01-fundamentals-PT-BR.md)
+- [Part 2 — Technical Glossary](02-technical-glossary-PT-BR.md)
+- [Part 3 — Practical Scenarios](03-practical-scenarios-PT-BR.md)
+- [Part 4 — Review Questions](04-review-questions-PT-BR.md)
+- [Part 5 — Final Synthesis](05-final-synthesis-PT-BR.md)
+- [References](06-references-PT-BR.md)
+
 
 ### Part 1 — Fundamentals
 
